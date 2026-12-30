@@ -12,3 +12,4 @@ All third-party assets are CC0 (public domain); credit is given as thanks.
 - Products, trolleys and icons are our own (art/props.py, assets/ui/*.svg).
 - Sounds and music are our own (art/sound.py). Announcements are machine generated with Supertonic 3 by Supertone (BigScience OpenRAIL-M licence).
 - Pop Mie, Le Minerale and Cuanki names belong to their owners; packaging in the game is our own drawing without logos.
+- Made with Godot Engine, copyright (c) 2014-present Godot Engine contributors, (c) 2007-2014 Juan Linietsky and Ariel Manzur, MIT licence: https://godotengine.org/license
